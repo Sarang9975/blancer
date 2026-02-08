@@ -1,0 +1,116 @@
+{
+  "chatStates": {
+    "7189875896": {
+      "step": "CLIENT_REVIEW",
+      "project": {
+        "scope": "beautiful UI",
+        "budget": 50000,
+        "currency": "USD",
+        "timeline_days": 14,
+        "additional_info": "Figma design document provided.",
+        "paymentType": "milestone",
+        "milestones": [
+          {
+            "description": "ui design",
+            "amount": 50000,
+            "status": "pending"
+          }
+        ],
+        "conversation": [
+          {
+            "role": "client",
+            "username": "mansikdkr",
+            "text": "BHAI JALDI KAM KARO",
+            "timestamp": "2026-02-08T05:22:32.564Z"
+          }
+        ]
+      },
+      "client": 7189875896,
+      "freelancer": 6732245065,
+      "missingField": null,
+      "history": null,
+      "role": "client",
+      "username": "mansikdkr",
+      "documents": [
+        {
+          "type": "photo",
+          "fileId": "AgACAgUAAxkBAAIBRmmHvIpM2xnhqgoT9FMqX5dZvH5PAAIpDmsb7JxAVHV_PPPvMDJSAQADAgADeQADOgQ"
+        }
+      ],
+      "tempProjectId": 1770528061202,
+      "projectId": 1770528077905,
+      "freelancerUsername": "sarangkdkr",
+      "escrowId": 982,
+      "submissionParts": []
+    },
+    "6732245065": {
+      "step": "WAITING_APPROVAL",
+      "client": 7189875896,
+      "clientUsername": "mansikdkr",
+      "freelancer": 6732245065,
+      "freelancerUsername": "sarangkdkr",
+      "project": {
+        "scope": "beautiful UI",
+        "budget": 50000,
+        "currency": "USD",
+        "timeline_days": 14,
+        "additional_info": "Figma design document provided.",
+        "paymentType": "milestone",
+        "milestones": [
+          {
+            "description": "ui design",
+            "amount": 50000,
+            "status": "pending"
+          }
+        ],
+        "conversation": [
+          {
+            "role": "client",
+            "username": "mansikdkr",
+            "text": "BHAI JALDI KAM KARO",
+            "timestamp": "2026-02-08T05:22:32.564Z"
+          }
+        ]
+      },
+      "projectId": 1770528077905,
+      "role": "freelancer",
+      "escrowId": 982,
+      "submissionParts": []
+    }
+  },
+  "projectStore": {
+    "1770528077905": {
+      "clientId": 7189875896,
+      "clientChatId": 7189875896,
+      "project": {
+        "scope": "beautiful UI",
+        "budget": 50000,
+        "currency": "USD",
+        "timeline_days": 14,
+        "additional_info": "Figma design document provided.",
+        "paymentType": "milestone",
+        "milestones": [
+          {
+            "description": "ui design",
+            "amount": 50000,
+            "status": "pending"
+          }
+        ],
+        "conversation": [
+          {
+            "role": "client",
+            "username": "mansikdkr",
+            "text": "BHAI JALDI KAM KARO",
+            "timestamp": "2026-02-08T05:22:32.564Z"
+          }
+        ]
+      },
+      "status": "accepted",
+      "freelancerId": 6732245065
+    }
+  },
+  "usernameMap": {
+    "mansikdkr": 7189875896,
+    "sarangkdkr": 6732245065
+  }
+}
