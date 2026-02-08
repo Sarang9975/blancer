@@ -1,0 +1,66 @@
+{
+  "chatStates": {
+    "1644556303": {
+      "step": "IDLE",
+      "client": 7189875896,
+      "clientUsername": "mansikdkr",
+      "freelancer": 1644556303,
+      "freelancerUsername": "Vishalkirthik",
+      "project": {
+        "scope": "UI design",
+        "budget": 7,
+        "currency": "INR",
+        "timeline_days": 2,
+        "additional_info": "None",
+        "paymentType": "onetime"
+      },
+      "projectId": 1770541609490,
+      "role": "freelancer"
+    },
+    "7189875896": {
+      "step": "WORKING",
+      "project": {
+        "scope": "UI design",
+        "budget": 7,
+        "currency": "INR",
+        "timeline_days": 2,
+        "additional_info": "None",
+        "paymentType": "onetime"
+      },
+      "client": 7189875896,
+      "freelancer": 1644556303,
+      "missingField": null,
+      "history": null,
+      "role": "client",
+      "username": "mansikdkr",
+      "tempProjectId": 1770541604478,
+      "projectId": 1770541609490,
+      "freelancerUsername": "Vishalkirthik",
+      "paymentMethod": "upi",
+      "transakOrderId": "ESC_1770541609490_1770541616086",
+      "escrowId": "2",
+      "agreementHash": "0x084db0eb36ec1a5569457442f7a63e687baad7624062a8623339498be01eef0a",
+      "paymentVerified": true
+    }
+  },
+  "projectStore": {
+    "1770541609490": {
+      "clientId": 7189875896,
+      "clientChatId": 7189875896,
+      "project": {
+        "scope": "UI design",
+        "budget": 7,
+        "currency": "INR",
+        "timeline_days": 2,
+        "additional_info": "None",
+        "paymentType": "onetime"
+      },
+      "status": "accepted",
+      "freelancerId": 1644556303
+    }
+  },
+  "usernameMap": {
+    "mansikdkr": 7189875896,
+    "vishalkirthik": 1644556303
+  }
+}
